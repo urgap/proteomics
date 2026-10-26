@@ -44,6 +44,8 @@ proteomics.validator = types.SimpleNamespace()
 proteomics.validator.ANY = "proteomics.validator.ANY"
 proteomics.validator.PERCOLATOR_CSV = ".percolator.csv"
 proteomics.validator.PEPTIDEFOREST_CSV = ".peptideforest.csv"
+proteomics.validator.MOKAPOT_PSMS = ".mokapot.psms.txt"
+proteomics.validator.MOKAPOT_PEPTIDES = ".mokapot.peptides.txt"
 
 proteomics.quantification = types.SimpleNamespace()
 proteomics.quantification.ANY = "proteomics.quantification.ANY"
